@@ -1,0 +1,16 @@
+
+:root{--accent:#2aa7b8}
+body{background:linear-gradient(180deg,#0f1723 0%, #071023 100%);color:#e6eef6}
+.container{max-width:900px}
+.navbar-brand{font-weight:600}
+.card{background:#0c1a26;border:0}
+.view{background:transparent}
+input,textarea,select{background:#071826;color:#e6eef6;border:1px solid rgba(255,255,255,0.06)}
+.form-control:focus{box-shadow:none;border-color:var(--accent)}
+.btn-outline-secondary{color:#e6eef6;border-color:rgba(255,255,255,0.06)}
+.small-muted{color:#9fb6c1}
+.flashcard{perspective:1000px}
+.flip-card{width:100%;min-height:150px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .6s;transform-style:preserve-3d}
+.flip-card .side{backface-visibility:hidden;padding:1.5rem}
+.flip-card .back{transform:rotateY(180deg)}
+.flip-card.flipped{transform:rotateY(180deg)}

@@ -1,0 +1,32 @@
+{
+  "schema": "pocket-classroom/v1",
+  "id": "sample1",
+  "meta": {
+    "title": "Intro to HTML",
+    "subject": "Web",
+    "level": "Beginner",
+    "description": "Basics of HTML"
+  },
+  "notes": [
+    "Tags, elements, attributes",
+    "Structure: html > head > body"
+  ],
+  "flashcards": [
+    {
+      "front": "What does HTML stand for?",
+      "back": "HyperText Markup Language"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which tag defines a paragraph?",
+      "choices": [
+        "<p>",
+        "<div>",
+        "<span>",
+        "<a>"
+      ],
+      "correct": 0
+    }
+  ]
+}
